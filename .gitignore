@@ -1,0 +1,7 @@
+# this prevents unnecessary files and private environment variables from being uploaded
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
